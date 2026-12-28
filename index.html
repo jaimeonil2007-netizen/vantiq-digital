@@ -193,7 +193,42 @@
         .hero-card, .contact-form, .contact-panel, .card, .panel { padding: 20px; }
         .footer-wrap { flex-direction: column; align-items: flex-start; }
       }
-    </style>
+      /* Introductory website makeover */
+    .makeover-hero-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      margin-top: 1rem;
+      color: var(--gold);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: .24em;
+    }
+    .makeover-hero-link:hover, .makeover-portfolio:hover { color: var(--gold-soft); }
+    .makeover-offer {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: clamp(1.5rem, 4vw, 3rem);
+      align-items: center;
+      padding: clamp(1.4rem, 4vw, 2.8rem);
+      margin-bottom: 2rem;
+      border: 1px solid var(--gold);
+      border-radius: var(--radius);
+      background: linear-gradient(125deg, rgba(213, 181, 107, .1), rgba(255, 255, 255, .015));
+      scroll-margin-top: 7rem;
+    }
+    .makeover-offer h3 { font-size: clamp(1.65rem, 3vw, 2.3rem); margin: .65rem 0; }
+    .makeover-offer p { color: var(--muted); }
+    .makeover-details { padding-left: 1.2rem; margin: 1rem 0; color: var(--text); }
+    .makeover-details li { margin: .4rem 0; }
+    .makeover-price { font-size: clamp(2.8rem, 5vw, 4rem); color: var(--gold); font-weight: 700; line-height: 1; }
+    .makeover-offer .actions { margin-top: 1.1rem; }
+    .makeover-portfolio { color: var(--gold); text-decoration: underline; text-underline-offset: .2em; }
+    .makeover-offer .makeover-scope { margin-top: 1rem; font-size: .86rem; line-height: 1.6; }
+    @media (max-width: 700px) {
+      .makeover-offer { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
   </head>
   <body>
     <header class="site-header">
@@ -222,6 +257,7 @@
               <a class="btn btn-primary" href="#contact">Get a Free Quote</a>
               <a class="btn btn-secondary" href="#services">Explore services</a>
             </div>
+            <a class="makeover-hero-link" href="#website-makeover">Limited introductory website makeover: $125 <span aria-hidden="true">→</span></a>
             <ul class="trust-bar" aria-label="Company values">
               <li>Strategy</li>
               <li>Design</li>
@@ -363,6 +399,28 @@
             <span class="eyebrow">Starting packages</span>
             <h2>Transparent pricing for modern business websites.</h2>
           </div>
+          <article class="makeover-offer" id="website-makeover" aria-labelledby="makeover-title" data-reveal>
+            <div>
+              <span class="eyebrow">Limited introductory offer</span>
+              <h3 id="makeover-title">One-page website makeover</h3>
+              <p>Give your small business a clean, modern website that looks great on desktop and mobile.</p>
+              <ul class="makeover-details">
+                <li>One responsive page with up to five sections</li>
+                <li>One revision included</li>
+                <li>HTML, CSS and JavaScript source files</li>
+                <li>Delivered in 5–7 business days after receiving your content</li>
+              </ul>
+              <a class="makeover-portfolio" href="https://contra.com/p/ZAq7elXb-responsive-website-concepts-for-local-businesses" target="_blank" rel="noopener noreferrer">Explore fictional local business design concepts</a>
+            </div>
+            <div>
+              <p class="makeover-price" aria-label="125 dollars">$125</p>
+              <p>Two initial project slots. Check current availability on Ko-fi.</p>
+              <div class="actions">
+                <a class="btn btn-primary" href="https://ko-fi.com/c/e7713262c3" target="_blank" rel="noopener noreferrer">View offer on Ko-fi</a>
+              </div>
+              <p class="makeover-scope">Domain, hosting, deployment, e-commerce, booking or payment integrations, and ongoing maintenance are not included.</p>
+            </div>
+          </article>
           <div class="pricing-grid">
             <article class="card pricing-card" data-reveal>
               <div class="top"><h3>Starter</h3><span class="mini-badge">Entry</span></div>
